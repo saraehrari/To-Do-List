@@ -1,0 +1,2 @@
+# To Do List
+## To-Do List App 📝  This To-Do List project is a simple and user-friendly task management application designed to help users organize their daily tasks and stay productive. It allows users to add new tasks, manage their to-do items, mark tasks as completed, and keep track of their progress. Through this project, I practiced my JavaScript skills, improved my understanding of interactive UI development, and gained more experience in building functional web applications. This project is another step forward in my journey as a Frontend Developer.
