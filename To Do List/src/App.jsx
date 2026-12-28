@@ -16,6 +16,11 @@ function Handleadd(){
     setSearch("")
 };
 
+function HandleDelete(item) {
+  const task = work.filter((task) => task !== item);
+  setWork(task);
+};
+
 return(
     <div>
     <input type="text"
@@ -30,7 +35,7 @@ return(
   {work.map((item) => (
     <li>
       {item}
-      <button>Delete</button>
+      <button onClick={() => HandleDelete(item)}>Delete</button>
     </li>
   ))}
 </ul>
