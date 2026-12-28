@@ -1,17 +1,19 @@
 
-
+/* Remove default spacing and control element sizes */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Main page background and font */
 body {
   background: #0b0912;
   font-family: Arial, sans-serif;
   color: #ffffff;
 }
 
+/* Center the To-Do List on the screen */
 .app {
   min-height: 100vh;
   display: flex;
@@ -20,6 +22,7 @@ body {
   padding: 30px 20px;
 }
 
+/* Main To-Do List card */
 .todo-container {
   width: 100%;
   max-width: 520px;
@@ -29,15 +32,18 @@ body {
   border-radius: 18px;
 }
 
+/* Main heading */
 h1 {
   font-size: 32px;
   font-weight: 700;
 }
 
+/* Purple dot beside the heading */
 h1 span {
   color: #a78bfa;
 }
 
+/* Subtitle under the heading */
 .subtitle {
   color: #9991a8;
   margin-top: 8px;
@@ -45,11 +51,13 @@ h1 span {
   font-size: 14px;
 }
 
+/* Arrange input and Add button horizontally */
 .input-section {
   display: flex;
   gap: 10px;
 }
 
+/* Input field styling */
 input {
   flex: 1;
   min-width: 0;
@@ -62,10 +70,12 @@ input {
   font-size: 14px;
 }
 
+/* Change input border when selected */
 input:focus {
   border-color: #a78bfa;
 }
 
+/* Add button styling */
 .add-btn {
   padding: 0 20px;
   border: none;
@@ -76,10 +86,12 @@ input:focus {
   cursor: pointer;
 }
 
+/* Add button hover effect */
 .add-btn:hover {
   background: #7c3aed;
 }
 
+/* Clear input button */
 .clear-btn {
   background: none;
   border: none;
@@ -89,6 +101,7 @@ input:focus {
   font-size: 12px;
 }
 
+/* Arrange task heading and counter */
 .task-header {
   display: flex;
   justify-content: space-between;
@@ -97,15 +110,18 @@ input:focus {
   margin-bottom: 15px;
 }
 
+/* Task heading */
 .task-header h2 {
   font-size: 17px;
 }
 
+/* Task counter */
 .task-header span {
   color: #a78bfa;
   font-size: 13px;
 }
 
+/* Remove default list styling and arrange tasks vertically */
 .task-list {
   list-style: none;
   display: flex;
@@ -113,6 +129,7 @@ input:focus {
   gap: 10px;
 }
 
+/* Individual task card */
 .task-item {
   display: flex;
   justify-content: space-between;
@@ -125,10 +142,12 @@ input:focus {
   font-size: 14px;
 }
 
+/* Allow long task names to wrap */
 .task-item span {
   overflow-wrap: anywhere;
 }
 
+/* Delete button styling */
 .delete-btn {
   background: transparent;
   border: 1px solid #74415d;
@@ -139,10 +158,12 @@ input:focus {
   font-size: 12px;
 }
 
+/* Delete button hover effect */
 .delete-btn:hover {
   background: #472238;
 }
 
+/* Message displayed when the list is empty */
 .empty-message {
   color: #82798e;
   text-align: center;
@@ -150,11 +171,15 @@ input:focus {
   font-size: 13px;
 }
 
+/* Responsive styling for smaller screens */
 @media (max-width: 480px) {
+
+  /* Reduce card padding on mobile */
   .todo-container {
     padding: 25px 18px;
   }
 
+  /* Reduce heading size on mobile */
   h1 {
     font-size: 27px;
   }
