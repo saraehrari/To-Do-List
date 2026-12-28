@@ -5,6 +5,9 @@ import { useState } from "react";
 
 function App(){
 const [search, setSearch] = useState("")
+const [work, setWork] = useState([
+    
+])
 function Handlesearch(){
     setSearch("")
 }
