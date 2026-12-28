@@ -5,11 +5,7 @@ import { useState } from "react";
 
 function App(){
 const [search, setSearch] = useState("")
-const [work, setWork] = useState([
-    'Exericise',
-    'Study React',
-    'Paractcing English'
-])
+const [work, setWork] = useState([])
 function Handlesearch(){
     setSearch("")
 };
@@ -28,7 +24,7 @@ return(
     placeholder="Add yor Work"
     />
 
-    <button onClick={Handlesearch}>Search</button>
+    <button onClick={Handlesearch}>delete</button>
     <button onClick={Handleadd}>Add</button>
     <ul>
     {work.map((item, index) => (
