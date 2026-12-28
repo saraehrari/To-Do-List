@@ -27,8 +27,8 @@ return(
     <button onClick={Handlesearch}>delete</button>
     <button onClick={Handleadd}>Add</button>
     <ul>
-    {work.map((item, index) => (
-    <li key={index}>{item}</li>
+  {work.map((item) => (
+    <li>{item}</li>
   ))}
 </ul>
 
