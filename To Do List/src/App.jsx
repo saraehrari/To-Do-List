@@ -4,7 +4,7 @@ import { useState } from "react";
 
 
 function App(){
-const [search, setSearch] = useState([])
+const [search, setSearch] = useState("")
 
 
 return(
