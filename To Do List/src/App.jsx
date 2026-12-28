@@ -10,8 +10,8 @@ const [search, setSearch] = useState([])
 return(
     <input type="text"
     value={search}
-    onChange={}
-    
+    onChange={(e)=> setSearch(e.target.value)}
+    placeholder="Add yor Work"
     />
 )
 
