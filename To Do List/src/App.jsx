@@ -29,7 +29,12 @@ return(
     />
 
     <button onClick={Handlesearch}>Search</button>
-
+    <button onClick={Handleadd}>Add</button>
+    <ul>
+    {work.map((item, index) => (
+    <li key={index}>{item}</li>
+  ))}
+</ul>
 
     </div>
 )
