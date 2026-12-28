@@ -28,7 +28,10 @@ return(
     <button onClick={Handleadd}>Add</button>
     <ul>
   {work.map((item) => (
-    <li>{item}</li>
+    <li>
+      {item}
+      <button>Delete</button>
+    </li>
   ))}
 </ul>
 
